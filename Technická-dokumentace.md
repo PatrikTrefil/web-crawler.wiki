@@ -11,8 +11,10 @@
 # Frontend
 
 - React
+- [`create-react-app`](https://create-react-app.dev/)
 - [Kreslení grafů](https://graphalchemist.github.io/Alchemy/#/)
 
 # Backend
 
 - ExpressJS
+- [Parcel](https://parceljs.org/)
