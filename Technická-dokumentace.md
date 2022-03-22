@@ -7,5 +7,12 @@
 - Apache web server
 - Docker pro kontejnery
 - npm workspaces and TurboRepo na management monorepozitáře
-- ExpressJS
+
+# Frontend
+
 - React
+- [Kreslení grafů](https://graphalchemist.github.io/Alchemy/#/)
+
+# Backend
+
+- ExpressJS
