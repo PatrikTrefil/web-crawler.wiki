@@ -12,7 +12,7 @@
 
 - React
 - [`create-react-app`](https://create-react-app.dev/)
-- [Kreslení grafů](https://graphalchemist.github.io/Alchemy/#/)
+- [Kreslení grafů AlchemyJS](https://graphalchemist.github.io/Alchemy/#/)
 
 # Backend
 
