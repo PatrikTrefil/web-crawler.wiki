@@ -1,2 +1,3 @@
 - zdrojové kódy a commit zprávy do repozitáře s kódem se píšou v Anglickém jazyce (jména funkcí, proměnných, atd.)
 - dokumentace a commit zprávy do repozitáře s dokumentací se píše v Českém jazyce
+- každá feature má svou branch
