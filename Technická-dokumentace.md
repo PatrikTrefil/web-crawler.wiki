@@ -18,3 +18,6 @@
 
 - ExpressJS
 - [Parcel](https://parceljs.org/)
+- [Apify SDK](https://sdk.apify.com/)?
+- [puppeteer](https://www.npmjs.com/package/puppeteer)?
+- [playwright](https://www.npmjs.com/package/playwright)?
