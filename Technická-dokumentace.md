@@ -13,6 +13,7 @@
 - React
 - [`create-react-app`](https://create-react-app.dev/)
 - [Kreslení grafů AlchemyJS](https://graphalchemist.github.io/Alchemy/#/)
+- Bootstrap
 
 # Backend
 
