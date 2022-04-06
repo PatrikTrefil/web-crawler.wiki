@@ -1,1 +1,2 @@
 - [Apify Academy](https://docs.apify.com/academy#why-learn)
+- [react-paginate](https://github.com/PatrikTrefil/web-crawler.wiki.git)
