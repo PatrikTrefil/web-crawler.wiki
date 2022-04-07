@@ -8,7 +8,7 @@
 
 ### Website records
 
-- `getWebsiteRecords(sortBy, required limit, required offset) returns [IWebsiteRecord]`
+- `getWebsiteRecords(sortBy, required limit, required offset, [filters]) returns [IWebsiteRecord]`
     - velikost vráceného pole má limit 100 prvků
 - `getWebsiteRecordDetails(required websiteRecordId) returns {IWebsiteRecord}`
 
