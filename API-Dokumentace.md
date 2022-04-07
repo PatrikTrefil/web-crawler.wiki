@@ -15,3 +15,7 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 - `getCrawlExecutions(required crawlId) returns [executions]`
 - `getCrawlExecutionDetails(required crawlId) returns {crawlExecution}`
 - `getCrawlNodeDetails(required nodeId) returns {crawlNode}`
+
+## GraphQL
+
+- TBA
