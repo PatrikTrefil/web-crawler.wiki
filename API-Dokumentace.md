@@ -1,7 +1,11 @@
+`websiteRecordTemplate` je *website record*, kde pouze data důležitá pro
+konfiguraci crawleru. `websiteRecord` je potomek typu `websiteRecordTemplate`
+a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
+
 ## Konfigurace crawleru
 
-- `createWebsiteRecord(URL, boundaryRegex, periodicity, label, active, tags) returns id`
-- `updateWebisteRecord(required recordId, URL, boundaryRegex, periodicity, label, active, tags)`
+- `createWebsiteRecord({websiteRecordTemplate}) returns recordId`
+- `updateWebisteRecord(required recordId, {websiteRecordTemplate})`
 - `deleteWebsiteRecord(required recordId)`
 
 ## Čtení dat
