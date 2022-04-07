@@ -2,7 +2,7 @@
 
 - `createCrawl(URL, boundaryRegex, periodicity, label, active, tags) returns id`
 - `updateCrawl(required crawlId, URL, boundaryRegex, periodicity, label, active, tags)`
-- `deleteCrawl(required crawlId)
+- `deleteCrawl(required crawlId)`
 
 ## Čtení dat
 
