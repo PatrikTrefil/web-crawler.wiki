@@ -11,7 +11,7 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 ## Čtení dat
 
 - `getWebsiteRecordIds() returns [websiteRecordIds]`
-- `getWebsiteRecordDetails(required websiteRecordId) returns (URL, boundaryREgex, periodicity, label, active, tags)`
+- `getWebsiteRecordDetails(required websiteRecordId) returns {websiteRecord}`
 - `getCrawlExecutions(required crawlId) returns [executions]`
 - `getCrawlExecutionDetails(required crawlId) returns {crawlExecution}`
 - `getCrawlNodeDetails(required nodeId) returns {crawlNode}`
