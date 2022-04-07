@@ -10,16 +10,16 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 
 ## Čtení dat
 
+### Website records
+
 - `getWebsiteRecordIds() returns [websiteRecordIds]`
 - `getWebsiteRecordDetails(required websiteRecordId) returns {IWebsiteRecord}`
-- `getCrawlExecutions(required crawlId) returns [executions]`
-- `getCrawlExecutionDetails(required crawlId) returns {crawlExecution}`
-- `getCrawlNodeDetails(required nodeId) returns {crawlNode}`
+
+### Executions - GraphQL
+
+- TBA
 
 ## Operace
 
 - `startCrawl() returns bool success`
 
-## GraphQL
-
-- TBA
