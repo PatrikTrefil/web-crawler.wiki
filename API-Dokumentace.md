@@ -5,7 +5,7 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 ## Konfigurace crawleru
 
 - `createWebsiteRecord({websiteRecordTemplate}) returns recordId`
-- `updateWebisteRecord(required recordId, {websiteRecordTemplate})`
+- `updateWebisteRecord({websiteRecordUpdate})`
 - `deleteWebsiteRecord(required recordId)`
 
 ## Čtení dat
