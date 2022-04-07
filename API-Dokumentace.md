@@ -12,7 +12,7 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 
 ### Website records
 
-- `getWebsiteRecordIds() returns [websiteRecordIds]`
+- `getWebsiteRecords(required IWebsiteRecordQuery) returns [IWebsiteRecord]`
 - `getWebsiteRecordDetails(required websiteRecordId) returns {IWebsiteRecord}`
 
 ### Executions - GraphQL
