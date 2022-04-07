@@ -8,7 +8,8 @@
 
 ### Website records
 
-- `getWebsiteRecords(sortBy, required limit, required offset, [filters]) returns [IWebsiteRecord]`
+- `getWebsiteRecords(sortBy, required limit, required offset, filterByURL, filterByLabel,  [filterByTags]) returns [IWebsiteRecord]`
+    - sortBy může nabývat těchto hodnot: "url", "lastExecution"
     - velikost vráceného pole má limit 100 prvků
 - `getWebsiteRecordDetails(required websiteRecordId) returns {IWebsiteRecord}`
 
