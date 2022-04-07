@@ -1,18 +1,14 @@
-`IWebsiteRecordTemplate` je *website record*, kde pouze data důležitá pro
-konfiguraci crawleru. `websiteRecord` je potomek typu `websiteRecordTemplate`
-a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
-
 ## Konfigurace crawleru
 
-- `createWebsiteRecord(required {IWebsiteRecordTemplate}) returns IActionResponse`
-- `updateWebisteRecord(required {IWebsiteRecordUpdate}) returns IActionResponse`
+- `createWebsiteRecord(required url, boundaryRegex, periodicityInSeconds, required label, required isActive, required tags) returns IActionResponse`
+- `updateWebisteRecord(required recordId, url, boundaryRegex, periodicityInSeconds, lable, isActive, tags) returns IActionResponse`
 - `deleteWebsiteRecord(required recordId: number) returns IActionResponse`
 
 ## Čtení dat
 
 ### Website records
 
-- `getWebsiteRecords(required IWebsiteRecordQuery) returns [IWebsiteRecord]`
+- `getWebsiteRecords(sortBy, required limit, required offset) returns [IWebsiteRecord]`
     - velikost vráceného pole má limit 100 prvků
 - `getWebsiteRecordDetails(required websiteRecordId) returns {IWebsiteRecord}`
 
@@ -22,5 +18,5 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 
 ## Operace
 
-- `startCrawl() returns bool success`
+- `startCrawl(required recordId) returns bool success`
 
