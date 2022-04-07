@@ -4,9 +4,9 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 
 ## Konfigurace crawleru
 
-- `createWebsiteRecord({IWebsiteRecordTemplate}) returns recordId`
-- `updateWebisteRecord({IWebsiteRecordUpdate})`
-- `deleteWebsiteRecord(required recordId)`
+- `createWebsiteRecord(required {IWebsiteRecordTemplate}) returns IActionResponse`
+- `updateWebisteRecord(required {IWebsiteRecordUpdate}) returns IActionResponse`
+- `deleteWebsiteRecord(required recordId: number) returns IActionResponse`
 
 ## Čtení dat
 
