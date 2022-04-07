@@ -13,6 +13,7 @@ a navíc obsahuje metadata jako ID, lastModificationDateTime, ...
 ### Website records
 
 - `getWebsiteRecords(required IWebsiteRecordQuery) returns [IWebsiteRecord]`
+    - velikost vráceného pole má limit 100 prvků
 - `getWebsiteRecordDetails(required websiteRecordId) returns {IWebsiteRecord}`
 
 ### Executions - GraphQL
