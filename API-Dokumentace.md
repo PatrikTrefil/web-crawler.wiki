@@ -1,8 +1,8 @@
 ## Konfigurace crawleru
 
-- `createWebsiteRecord(required url, boundaryRegex, periodicityInSeconds, required label, required isActive, required tags) returns IActionResponse`
-- `updateWebisteRecord(required recordId, url, boundaryRegex, periodicityInSeconds, lable, isActive, tags) returns IActionResponse`
-- `deleteWebsiteRecord(required recordId: number) returns IActionResponse`
+- `createWebsiteRecord(required url, boundaryRegex, periodicityInSeconds, required label, required isActive, required tags)`
+- `updateWebisteRecord(required recordId, url, boundaryRegex, periodicityInSeconds, lable, isActive, tags)`
+- `deleteWebsiteRecord(required recordId: number)`
 
 ## Čtení dat
 
