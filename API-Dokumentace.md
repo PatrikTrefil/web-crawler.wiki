@@ -1,13 +1,3 @@
-## Konfigurace crawleru
+Dokumentace byla přepsána podle OpenAPI specifikace a je k nalezení v [tomto souboru](../../web-crawler/blob/main/src/apps/crawler-server/openapi.yaml).
 
-- `createCrawl(URL, boundaryRegex, periodicity, label, active, tags) returns id`
-- `updateCrawl(required crawlId, URL, boundaryRegex, periodicity, label, active, tags)`
-- `deleteCrawl(required crawlId)
-
-## Čtení dat
-
-- `getCrawlIds() returns [crawlIds]`
-- `getCrawlDetails(required crawlId) returns (URL, boundaryREgex, periodicity, label, active, tags)`
-- `getCrawlExecutions(required crawlId) returns [executions]`
-- `getCrawlExecutionDetails(required crawlId) returns {crawlExecution}`
-- `getCrawlNodeDetails(required nodeId) returns {crawlNode}`
+Pro zobrazení lze použít např. [Swagger editor](https://editor.swagger.io/)
